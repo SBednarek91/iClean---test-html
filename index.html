@@ -1,0 +1,2716 @@
+﻿<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>iClean - Profesjonalna Firma Sprzątająca Aleksandrów Łódzki | Usługi Sprzątania</title>
+    <meta name="description" content="iClean to Twoja lokalna firma sprzątająca. Oferujemy kompleksowe usługi sprzątania domów i biur. Wykorzystujemy profesjonalne środki czystości oraz sprzęt Dyson i Karcher.">
+    <meta name="keywords" content="firma sprzątająca, usługi sprzątania, środki czystości, mycie okien, sprzątanie mieszkań, Aleksandrów Łódzki">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Yesteryear&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "CleaningService",
+          "name": "iClean",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Aleksandrów Łódzki",
+            "addressCountry": "PL"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "51.8122",
+            "longitude": "19.3039"
+          },
+          "telephone": "+48733939696",
+          "priceRange": "$$",
+          "image": "https://icleanlodz.pl/grafiki/logo_transparent_bez-napisu.webp"
+        }
+    </script>
+   
+
+   <style>
+                body {
+                    font-family: 'Roboto Condensed', sans-serif;
+                }
+                /* ====== Global UX ====== */
+                html {
+                    scroll-behavior: smooth;
+                }
+
+                :target {
+                    scroll-margin-top: 150px;
+                }
+                
+                /* HEADER GLASSY */
+                .site-header {
+                    position: sticky;
+                    top: 0;
+                    z-index: 1000;
+                    background: rgba(251,247,241,.75);
+                    backdrop-filter: blur(14px);
+                    -webkit-backdrop-filter: blur(14px);
+                    border-bottom: 2px solid rgba(217,155,216,.7);
+                    box-shadow: 0 12px 30px rgba(0,0,0,.08);
+                }
+
+                /* CONTAINER */
+                .header__inner {
+                    max-width: 90%;
+                    margin: 0 auto;
+                    padding: 10px 0;
+                }
+
+                /* LOGO */
+                /*.header__logo{
+          height: 100px;
+          width: auto;
+          display: block;
+        }*/
+
+                /* CENTER MENU */
+                .header__center {
+                    flex: 1;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    gap: 32px;
+                }
+
+                /* NAV LINKS */
+                .header__link {
+                    font-family: "Roboto Condensed", sans-serif;
+                    font-size: 20px;
+                    font-weight: 600;
+                    color: #D99BD8;
+                    text-decoration: none;
+                    transition: all .25s ease;
+                }
+
+                    .header__link:hover {
+                        color: #908DCE;
+                        text-shadow: 0 8px 18px rgba(144,141,206,.3);
+                        transform: translateY(-2px);
+                    }
+
+                /* BUTTON */
+                .header__btn {
+                    font-family: "Roboto Condensed", sans-serif;
+                    font-weight: 700;
+                    padding: 12px 20px;
+                    background: #111827;
+                    color: #D99BD8;
+                    border: 2px solid rgba(217,155,216,.7);
+                    border-radius: 0;
+                    text-decoration: none;
+                    transition: all .25s ease;
+                    box-shadow: 0 10px 24px rgba(0,0,0,.15);
+                }
+
+                    .header__btn:hover {
+                        background: #222;
+                        transform: translateY(-2px);
+                        box-shadow: 0 16px 36px rgba(0,0,0,.22);
+                    }
+
+                /* MOBILE FIX */
+                @media (max-width: 991.98px) {
+                    .header__inner {
+                        max-width: 94%;
+                        height:80px;
+                        padding: 10px 0;
+                    }
+
+
+                    .reveal {
+                        opacity: 0;
+                        transform: translateY(8px);
+                    }
+                }
+
+        a:focus, button:focus {
+            outline: 3px solid #ff00ff;
+            outline-offset: 4px;
+        }
+
+                /* ====== Header (glassy, responsive, offcanvas) ====== */
+                /* .site-header{
+                  position: sticky;
+                  top: 0;
+                  z-index: 1000;
+                  background: rgba(251,247,241,.72);
+                  backdrop-filter: blur(14px);
+                  -webkit-backdrop-filter: blur(14px);
+                  border-bottom: 1px solid rgba(0,0,0,.06);
+                  transition: box-shadow .2s ease, background-color .2s ease;
+                }*/
+                .site-header.is-scrolled {
+                    background: rgba(251,247,241,.90);
+                    box-shadow: 0 14px 34px rgba(0,0,0,.10);
+                }
+
+                .header__inner {
+                    max-width: 90%;
+                    padding: 04px 0;
+                }
+
+                @media (max-width: 991.98px) {
+                    .header__inner {
+                        max-width: 94%;
+                        padding: 10px 0;
+                    }
+                }
+
+                .header__logo {
+                    height: 150px;
+                    width: auto;
+                    display: block;
+                }
+
+                .header__center {
+                    flex: 1;
+                    justify-content: center;
+                    gap: 22px;
+                }
+
+                .header__link {
+                    padding: 8px 10px;
+                    font-weight: 700;
+                    color: #111827 !important;
+                    border-radius: 999px;
+                    transition: background-color .2s ease, transform .2s ease, opacity .2s ease;
+                    opacity: .9;
+                    text-decoration: none;
+                }
+
+                    .header__link:hover {
+                        background: rgba(0,0,0,.06);
+                        transform: translateY(-1px);
+                        opacity: 1;
+                    }
+
+                .header__btn {
+                    font-family: 'Yesteryear', cursive;
+                    font-size: 24px;
+                    font-weight: 600;
+                    background: #FCC5F8;
+                    color: #b744ee;
+                    border: 1px solid rgba(255, 214, 255.35);
+                    border-radius: 10px;
+                    padding: 10px 18px;
+                    text-decoration: none;
+                    transition: all .2s ease;
+                    box-shadow: 0 12px 26px rgba(0,0,0,.10);
+                }
+
+                    .header__btn:hover {
+                        background: #D99BD8;
+                        color: #9538c2;
+                        transform: translateY(-1px);
+                        box-shadow: 0 16px 34px rgba(0,0,0,.14);
+                    }
+
+                .header__toggler {
+                    border: 0;
+                    box-shadow: none !important;
+                }
+
+
+                /* ====== Dividery między sekcjami ====== */
+                body > span.flex.items-center {
+                    display: flex;
+                    align-items: center;
+                    margin: 2.25rem 0 3.25rem; /* więcej oddechu, głównie na bottom */
+                }
+
+                    body > span.flex.items-center .lead_h1 {
+                        margin: 0;
+                    }
+
+                    body > span.flex.items-center .newsletter-heading {
+                        margin: 0;
+                    }
+
+                @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400&display=swap');
+
+                /* Animacja wejścia (Slide z prawej) */
+                .show-btn {
+                    opacity: 1 !important;
+                    transform: translateX(0) !important;
+                    pointer-events: auto !important;
+                }
+
+                /*.font-yesteryear {
+                    font-family: 'Yesteryear', cursive;
+                }*/
+
+                .container-center {
+                    max-width: 1200px;
+                    margin-left: auto;
+                    margin-right: auto;
+                    width: 100%;
+                }
+
+                .navbar-brand {
+                    letter-spacing: 1px;
+                }
+
+                .nav-link {
+                    font-weight: 600;
+                    color: #1f2937 !important;
+                    transition: color .2s ease;
+                }
+
+                    .nav-link:hover {
+                        color: #000 !important;
+                    }
+
+                .navbar-toggler {
+                    border: none;
+                }
+
+                .img-wrap {
+                    overflow: hidden;
+                    border-radius: 1rem;
+                }
+
+                .img-zoom {
+                    width: 100%;
+                    height: auto;
+                    display: block;
+                    transition: transform 0.6s ease;
+                }
+
+                .img-wrap:hover .img-zoom {
+                    transform: scale(1.1);
+                }
+
+                .section-full {
+                    width: 100%;
+                    padding: 1.2rem;
+                    background-color: #fafafa; /* bg-neutral-50 */
+                    margin-top: 0;
+                    margin-bottom: 0;
+                }
+                /* --- Sekcja / tło --- */
+                .sec {
+                    width: 100%;
+                    padding-top: 1.2rem; /* ~ pt-24 */
+                    padding-bottom: 1.2rem; /* ~ pb-6 */
+                    padding-left: 0.2rem;
+                    padding-right: 0.2rem;
+                    background: #fbf7f1; /* jasny krem/natural */
+                }
+
+                /* Max 1200 i wyśrodkowanie */
+                .sec__wrap {
+                    max-width: 1200px;
+                    margin: 0 auto;
+                }
+
+                .sec__grid {
+                    display: grid;
+                    grid-template-columns: 1fr;
+                    gap: 2rem;
+                }
+
+                @media(min-width:1024px) {
+                    .sec__grid {
+                        grid-template-columns: 1fr 1fr;
+                    }
+                }
+
+                /* Accordion (Option B) */
+                .acc__btn {
+                    width: 100%;
+                    margin-top: 1rem;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 12px;
+                    padding: .9rem 1rem;
+                    border-radius: 1rem;
+                    background: rgba(255,255,255,.6);
+                    box-shadow: 0 8px 22px rgba(0,0,0,.05);
+                    transition: transform .25s ease, background-color .25s ease, box-shadow .25s ease;
+                }
+
+                    .acc__btn:hover {
+                        background: #fff1df;
+                        transform: scale(1.01);
+                        box-shadow: 0 14px 34px rgba(0,0,0,.08);
+                    }
+
+                .acc__label {
+                    font-weight: 600;
+                    color: #1f2937;
+                }
+
+                .acc__icon {
+                    width: 34px;
+                    height: 34px;
+                    border-radius: 999px;
+                    display: grid;
+                    place-items: center;
+                    background: rgba(0,0,0,.04);
+                    font-size: 1.2rem;
+                    line-height: 1;
+                    transition: transform .25s ease, background-color .25s ease;
+                }
+
+                .acc__panel {
+                    margin-top: .75rem;
+                }
+
+                /* Clamp 4 linie */
+                .acc__text {
+                    margin-top: .75rem;
+                    color: #4b5563;
+                    line-height: 1.75;
+                    display: -webkit-box;
+                    -webkit-line-clamp: 4;
+                    -webkit-box-orient: vertical;
+                    overflow: hidden;
+                    position: relative;
+                    transition: all .35s ease;
+                }
+
+                    /* Gradient fade na dole */
+                    .acc__text::after {
+                        content: "";
+                        position: absolute;
+                        bottom: 0;
+                        left: 0;
+                        width: 100%;
+                        height: 40px;
+                        background: linear-gradient(to bottom, rgba(251,247,241,0), #fbf7f1);
+                        transition: opacity .3s ease;
+                    }
+
+                /* po otwarciu */
+                .acc__panel.is-open .acc__text {
+                    -webkit-line-clamp: unset;
+                    overflow: visible;
+                }
+
+                    .acc__panel.is-open .acc__text::after {
+                        opacity: 0;
+                    }
+
+                /* Flipbox */
+                .flip {
+                    perspective: 1200px;
+                    border-radius: 1.25rem;
+                }
+
+                .flip__inner {
+                    position: relative;
+                    width: 100%;
+                    min-height: 190px;
+                    transform-style: preserve-3d;
+                    transition: transform .7s ease;
+                    border-radius: 1.25rem;
+                }
+
+                .flip:hover .flip__inner,
+                .flip:focus-within .flip__inner,
+                .flip.is-flipped .flip__inner {
+                    transform: rotateY(180deg);
+                }
+
+                .flip__face {
+                    position: absolute;
+                    inset: 0;
+                    backface-visibility: hidden;
+                    border-radius: 1.25rem;
+                    padding: 1.25rem;
+                    background: rgba(255,255,255,.65);
+                    box-shadow: 0 10px 25px rgba(0,0,0,.06);
+                }
+
+                .flip__back {
+                    transform: rotateY(180deg);
+                }
+
+                .flip__title {
+                    font-weight: 700;
+                    font-size: 1.15rem;
+                    color: #1f2937;
+                }
+
+                .flip__text {
+                    margin-top: .5rem;
+                    color: #4b5563;
+                    line-height: 1.7;
+                }
+
+                .flip__cta {
+                    margin-top: 1rem;
+                    display: inline-flex;
+                    align-items: center;
+                    gap: .5rem;
+                    font-weight: 600;
+                    color: #111827;
+                    padding: .6rem .9rem;
+                    border-radius: .9rem;
+                    background: #fff1df;
+                }
+
+                /* Flipbox image background (front) */
+                .flip__front {
+                    background-size: cover;
+                    background-position: center;
+                    background-repeat: no-repeat;
+                    position: relative;
+                    overflow: hidden;
+                }
+
+                    /* overlay dla czytelności */
+                    .flip__front::before {
+                        content: "";
+                        position: absolute;
+                        inset: 0;
+                        background: linear-gradient( to bottom, rgba(0,0,0,.55), rgba(0,0,0,.15) );
+                    }
+
+                    /* tekst na wierzchu overlay */
+                    .flip__front > * {
+                        position: relative;
+                        z-index: 1;
+                        color: #fff;
+                    }
+
+                    /* CTA bardziej “widać” na zdjęciu */
+                    .flip__front .flip__cta {
+                        background: rgba(255,255,255,.85);
+                        color: #111827;
+                    }
+
+                .flip__front--img {
+                    position: relative;
+                    overflow: hidden;
+                }
+
+                .flip__img {
+                    position: absolute;
+                    inset: 0;
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    transform: scale(1.02);
+                }
+
+                .flip__overlay {
+                    position: absolute;
+                    inset: 0;
+                    background: linear-gradient(to bottom, rgba(0,0,0,.55), rgba(0,0,0,.15));
+                }
+
+                .flip__front--img > *:not(.flip__img):not(.flip__overlay) {
+                    position: relative;
+                    z-index: 1;
+                    color: #fff;
+                }
+
+                }
+
+                /* Kafle/kolumny: padding 2 (0.5rem), hover tła cieplejszy */
+                .sec__col {
+                    padding: 0.2rem; /* ~ p-2 */
+                    border-radius: 0.25rem; /* fajny soft */
+                    transition: transform .25s ease, background-color .25s ease, box-shadow .25s ease, opacity .6s ease;
+                    background: rgba(255,255,255,.55);
+                    box-shadow: 0 10px 25px rgba(0,0,0,.05);
+                    opacity: 0; /* start dla animacji */
+                    transform: translateY(8px); /* delikatnie “wejście” */
+                }
+
+                    .sec__col:hover {
+                        background: #fff1df; /* cieplejszy hover */
+                        transform: translateY(0) scale(0.98);
+                        box-shadow: 0 14px 34px rgba(0,0,0,.08);
+                    }
+
+                /* --- Animacje (left / right) --- */
+                @keyframes fadeInLeft {
+                    from {
+                        opacity: 0;
+                        transform: translateX(-18px);
+                    }
+
+                    to {
+                        opacity: 1;
+                        transform: translateX(0);
+                    }
+                }
+
+                @keyframes fadeInRight {
+                    from {
+                        opacity: 0;
+                        transform: translateX(18px);
+                    }
+
+                    to {
+                        opacity: 1;
+                        transform: translateX(0);
+                    }
+                }
+
+                /* aktywacja po wejściu w viewport */
+                .inview-left {
+                    animation: fadeInLeft .7s ease both;
+                    opacity: 1;
+                }
+
+                .inview-right {
+                    animation: fadeInRight .7s ease both;
+                    opacity: 1;
+                }
+
+                /* redukcja ruchu */
+                @media (prefers-reduced-motion: reduce) {
+                    .sec__col, .inview-left, .inview-right {
+                        animation: none !important;
+                        transition: none !important;
+                        opacity: 1 !important;
+                        transform: none !important;
+                    }
+                }
+
+        .lead_h1 {
+            font-family: 'Yesteryear', cursive;
+            font-size: 54px;
+            font-weight: 500;
+            letter-spacing: 3px;
+            color: #3b82f6 !important; /* Wyraźniejszy błękit */
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1); /* Lżejszy cień dla czytelności */
+            margin-bottom: 2rem;
+            text-align: center;
+            
+        }
+
+        .lead_h2 {
+            font-family: 'Yesteryear', cursive;
+            font-size: 38px;
+            font-weight: 400;
+            letter-spacing: 1px;
+            color: #3b82f6 !important; /* Wyraźniejszy błękit */
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1); /* Lżejszy cień dla czytelności */
+        }
+
+        .lead_h3 {
+            font-family: "Roboto Condensed", sans-serif;
+            font-size: 26px;
+            font-weight: 500;
+            letter-spacing: 1.2px;
+            color: #3b82f6 !important; /* Wyraźniejszy błękit */
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1); /* Lżejszy cień dla czytelności */
+        }
+
+                .sub_lead {
+                    font-family: 'Roboto Condensed', sans-serif;
+                    font-size: 18px;
+                    font-weight: 400;
+                    color: #5C5248;
+                    text-align: center;
+                    padding-top: 1.5rem; /* py-6 */
+                    padding-bottom: 1.5rem;
+                }
+
+
+                .btn-gradient {
+                    color: white;
+                    background: linear-gradient(to right, #a855f7, #ec4899);
+                    font-family: 'Yesteryear', cursive;
+                    font-weight: 400;
+                    border-radius: 0.5rem;
+                    font-size: 1.6rem;
+                    padding: 0.4rem 0.6rem;
+                    transition: all 0.3s ease;
+                }
+
+                    .btn-gradient:hover {
+                        background: linear-gradient(to left, #a855f7, #ec4899);
+                    }
+
+                    .btn-gradient:focus {
+                        outline: none;
+                        box-shadow: 0 0 0 4px rgba(233, 213, 255, 0.8);
+                    }
+
+                    .btn-gradient:active {
+                        transform: scale(0.97);
+                    }
+                /* GŁÓWNA KARTA */
+                .pricing-card {
+                    display: flex;
+                    flex-direction: column;
+                    padding: 0; /* Zgodnie z prośbą */
+                    gap: 20px; /* Odstępy między elementami: 20px */
+
+                    background-color: rgba(252, 197, 248, 0.6); /* #FCC5F8 na 60% */
+                    border: 2px solid #FCC5F8; /* #FCC5F8 na 100% */
+                    border-radius: 0; /* Rogi na ostro */
+
+                    text-align: center;
+                    color: #111827;
+                    width: 100%;
+                    max-width: 32rem;
+                    margin-left: auto;
+                    margin-right: auto;
+                    transition: transform 0.2s ease;
+                }
+
+                /* NAGŁÓWEK W KARCIE */
+                .pricing-title {
+                    background-color: #B1D2EC;
+                    font-family: 'Roboto Condensed', sans-serif;
+                    font-size: 28px;
+                    font-weight: 600;
+                    text-transform: uppercase;
+                    color: #4A3F35;
+                    width: 100%;
+                    padding: 15px 0;
+                    display: block;
+                    /* Brak margin-bottom, bo gap: 20px w karcie załatwia sprawę odstępu */
+                }
+
+                /* KONTENER NA TREŚĆ (opcjonalnie) */
+                /* Jeśli chcesz, aby tekst w środku (cena, lista) nie dotykał krawędzi ramki,
+                możesz dodać padding tylko dla tych elementów w HTML lub stworzyć klasę: */
+                .pricing-content {
+                    padding: 0 20px 20px 20px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 20px;
+                    flex-grow: 1;
+                }
+
+                /* Cena: roboto condensed 44, 600, #4A3F35 */
+                .pricing-value {
+                    font-family: 'Roboto Condensed', sans-serif;
+                    font-size: 44px;
+                    font-weight: 600;
+                    color: #4A3F35;
+                    line-height: 1; /* Eliminuje domyślne światło między wierszami */
+                }
+
+                /* Dopisek: roboto condensed 18, 400, #5C5248 */
+                .pricing-period {
+                    font-family: 'Roboto Condensed', sans-serif;
+                    font-size: 18px;
+                    font-weight: 400;
+                    color: #5C5248;
+                    line-height: 1;
+                }
+
+                /* Kontener, który trzyma je blisko siebie */
+                .pricing-price-box {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    gap: 0; /* Gwarancja braku odstępu */
+                    margin: 10px 0; /* Delikatny margines od góry i dołu dla czytelności */
+                }
+
+                /* Kontener elementu listy */
+                .benefit-item {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px; /* Odstęp ikona-treść */
+                    padding: 0 20px;
+                }
+
+                /* Styl ikony w benefitach */
+                .benefit-icon {
+                    width: 30px;
+                    height: 30px;
+                    flex-shrink: 0;
+                    color: #5C5248;
+                }
+
+                /* Treść benefitu: roboto condensed 18, 400, #5C5248 */
+                .benefit-text {
+                    font-family: 'Roboto Condensed', sans-serif;
+                    font-size: 18px;
+                    font-weight: 400;
+                    color: #5C5248;
+                    text-align: left;
+                }
+
+                /* Divider: solid, 2px, jasny szary, odstęp 6px przed i po */
+                .benefit-divider {
+                    border: 0;
+                    border-top: 2px solid #E5E7EB; /* jasny szary (gray-200) */
+                    margin: 6px 20px; /* 20px marginesu bocznego, żeby nie dotykał ramki karty */
+                }
+
+                /* Ikona "ptaszka" w liście */ /* Nowa klasa dla kontenera 2-kolumnowego */
+                .two-col-section-card {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 0;
+                    width: 95%;
+                    height: auto;
+                    min-height: 200px;
+                    border: 2px solid #FCC5F8;
+                    background-color: #FFFFFF;
+                    transition: background-color 0.3s ease;
+                    margin-left: auto;
+                    margin-right: auto;
+                    margin-bottom: 12px;
+                }
+
+                    /* Hover dla całego kontenera */
+                    .two-col-section-card:hover {
+                        background-color: #B1D2EC; /* Kolor tła na hover */
+                    }
+
+                /* Styl dla kontenera obrazu */
+                /* Kontener lewej strony (40%) */
+                .two-col-left {
+                    width: 40%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    padding: 20px; /* Dodatkowy oddech wokół obrazka */
+                }
+
+                /* Okno obrazka ograniczone do 60% kontenera */
+                .two-col-image-window {
+                    width: 60%; /* To ogranicza obrazek zgodnie z prośbą */
+                    aspect-ratio: 1 / 1; /* Opcjonalnie: robi z obrazka kwadrat, możesz usunąć jeśli wolisz prostokąt */
+                    overflow: hidden;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+
+                /* Sam obrazek */
+                .two-col-image {
+                    width: 80%;
+                    height: auto;
+                    object-fit: contain;
+                    transition: transform 0.3s ease;
+                }
+
+                /* Hover: tylko obrazek rośnie, okno go przycina */
+                .two-col-image-window:hover .two-col-image {
+                    transform: scale(1.1);
+                }
+
+                /* Styl dla prawej kolumny tekstowej */
+                .two-col-text-content {
+                    padding: 6px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 20px; /* Odstęp między elementami */
+                    align-items: center; /* Wyśrodkowanie elementów w kolumnie */
+                    justify-content: center;
+                    text-align: center; /* Domyślne wyśrodkowanie akapitów */
+                }
+
+                /* Styl nagłówka w prawej kolumnie */
+                .two-col-heading {
+                    font-family: 'Roboto Condensed', sans-serif;
+                    font-size: 28px;
+                    font-weight: 600;
+                    text-transform: capitalize; /* Kapitaliki zamiast uppercase, żeby wyglądało naturalniej */
+                    color: #FCC5F8;
+                    text-shadow: 4px -2px 5px #B1D2EC; /* Cień */
+                    transition: color 0.3s ease; /* Płynna zmiana koloru na hover */
+                }
+
+                /* Hover dla nagłówka */
+                .two-col-section-card:hover .two-col-heading {
+                    color: #D99BD8; /* Kolor na hover */
+                }
+
+                /* Styl dla akapitu w prawej kolumnie */
+                .two-col-paragraph {
+                    max-width: 60%; /* Szerokość akapitu */
+                    margin-left: auto;
+                    margin-right: auto;
+                    color: #4A3F35; /* Domyślny kolor tekstu */
+                    font-family: 'Roboto Condensed', sans-serif;
+                    font-size: 16px;
+                }
+
+                /* Responsywność dla 2 kolumn */
+                @media (min-width: 1024px) { /* Lg breakpoint dla Tailwinda */
+                    .two-col-section-card {
+                        flex-direction: row; /* Na desktopie kolumny obok siebie */
+                    }
+
+                    .two-col-left {
+                        width: 40%;
+                    }
+
+                    .two-col-right {
+                        width: 60%;
+                    }
+                }
+
+                .simple-carousel {
+                    position: relative;
+                    width: 100%;
+                    max-width: 1200px;
+                    margin: 0 auto;
+                }
+
+                .c-viewport {
+                    overflow: hidden;
+                    width: 100%;
+                }
+
+                .c-track {
+                    display: flex;
+                    transition: transform 0.35s ease;
+                    will-change: transform;
+                }
+
+                .c-item {
+                    flex: 0 0 calc(100% / 3); /* domyślnie 3 widoczne */
+                    padding: 8px;
+                    box-sizing: border-box;
+                }
+
+                    .c-item img {
+                        width: 100%;
+                        height: 260px;
+                        object-fit: cover;
+                        border-radius: 16px;
+                        cursor: pointer;
+                        transition: transform 0.6s ease;
+                    }
+
+                        .c-item img:hover {
+                            transform: scale(1.06);
+                        }
+
+                /* strzałki */
+                .c-arrow {
+                    position: absolute;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    border: 0;
+                    cursor: pointer;
+                    z-index: 5;
+                    padding: 10px 14px;
+                    font-size: 26px;
+                    color: #fff;
+                    background: rgba(0,0,0,0.45);
+                    border-radius: 14px;
+                }
+
+                .c-prev {
+                    left: 8px;
+                }
+
+                .c-next {
+                    right: 8px;
+                }
+
+                /* RWD: 2 widoczne na tablet */
+                @media (max-width: 1023px) {
+                    .c-item {
+                        flex: 0 0 calc(100% / 2);
+                    }
+
+                        .c-item img {
+                            height: 220px;
+                        }
+                }
+
+                /* RWD: 1 widoczny na mobile */
+                @media (max-width: 639px) {
+                    .c-item {
+                        flex: 0 0 100%;
+                    }
+
+                        .c-item img {
+                            height: 210px;
+                        }
+                }
+
+                /* POPUP (jak u Ciebie wcześniej) */
+                .image-popup {
+                    display: none;
+                    position: fixed;
+                    inset: 0;
+                    background: rgba(0,0,0,0.85);
+                    justify-content: center;
+                    align-items: center;
+                    z-index: 9999;
+                }
+
+                .popup-img {
+                    max-width: 92%;
+                    max-height: 92%;
+                    border-radius: 14px;
+                }
+
+                .close-popup {
+                    position: absolute;
+                    top: 18px;
+                    right: 26px;
+                    background: transparent;
+                    border: 0;
+                    color: #fff;
+                    font-size: 44px;
+                    cursor: pointer;
+                }
+
+                /* ====== UI: cards / forms / buttons ====== */
+                .ui-card {
+                    border-radius: 1.25rem;
+                    background: rgba(255,255,255,.65);
+                    box-shadow: 0 10px 25px rgba(0,0,0,.06);
+                    padding: 1.25rem;
+                }
+
+                .ui-btn {
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: .5rem;
+                    width: 100%;
+                    padding: .85rem 1rem;
+                    border-radius: 1rem;
+                    font-weight: 700;
+                    background: #fff1df;
+                    color: #111827;
+                    box-shadow: 0 10px 25px rgba(0,0,0,.06);
+                    transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease;
+                }
+
+                    .ui-btn:hover {
+                        transform: scale(1.01);
+                        box-shadow: 0 14px 34px rgba(0,0,0,.08);
+                    }
+
+                    .ui-btn:disabled {
+                        opacity: .55;
+                        cursor: not-allowed;
+                        transform: none;
+                    }
+
+                .ui-field {
+                    display: flex;
+                    flex-direction: column;
+                    gap: .35rem;
+                }
+
+                .ui-label {
+                    font-weight: 600;
+                    text-align: center;
+                    color: #1f2937;
+                }
+
+                .ui-input, .ui-textarea, .ui-select {
+                    width: 100%;
+                    border-radius: 1rem;
+                    padding: .8rem .95rem;
+                    background: rgba(255,255,255,.85);
+                    border: 1px solid rgba(0,0,0,.08);
+                    outline: none;
+                    transition: box-shadow .2s ease, border-color .2s ease, transform .2s ease;
+                }
+
+                .ui-textarea {
+                    min-height: 130px;
+                    resize: vertical;
+                }
+
+                    .ui-input:focus, .ui-textarea:focus, .ui-select:focus {
+                        border-color: rgba(0,0,0,.18);
+                        box-shadow: 0 0 0 4px rgba(0,0,0,.06);
+                    }
+
+                .ui-help {
+                    font-size: .9rem;
+                    color: #6b7280;
+                }
+
+                .ui-error {
+                    font-size: .9rem;
+                    color: #b91c1c;
+                    margin-top: .25rem;
+                    display: none;
+                }
+
+                    .ui-error.is-on {
+                        display: block;
+                    }
+
+                .ui-row {
+                    display: grid;
+                    grid-template-columns: 1fr;
+                    gap: 14px;
+                }
+
+                @media(min-width:768px) {
+                    .ui-row {
+                        grid-template-columns: 1fr 1fr;
+                    }
+                }
+
+                /* ====== Reviews ====== */
+                .review {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 0.15rem;
+                }
+
+                .review__text {
+                    color: #374151;
+                    line-height: 1.75;
+                    margin: 0;
+                }
+
+                .review__meta {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 12px;
+                    flex-wrap: wrap;
+                }
+
+                .review__name {
+                    font-weight: 700;
+                    color: #111827;
+                    margin: 0;
+                }
+
+                .stars {
+                    display: inline-flex;
+                    gap: 4px;
+                    align-items: center;
+                }
+
+                .star svg {
+                    width: 18px;
+                    height: 18px;
+                    display: block;
+                    opacity: .95;
+                    color: #FACC15; /* złoty */
+                    fill: #FACC15;
+                }
+
+                /* ====== Calendar ====== */
+                .cal {
+                    border-radius: 1.25rem;
+                    background: rgba(255,255,255,.65);
+                    box-shadow: 0 10px 25px rgba(0,0,0,.06);
+                    padding: 1.25rem;
+                }
+
+                .cal__head {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 10px;
+                    margin-bottom: .75rem;
+                }
+
+                .cal__title {
+                    font-weight: 800;
+                    color: #111827;
+                }
+
+                .cal__grid {
+                    display: grid;
+                    grid-template-columns: repeat(7, 1fr);
+                    gap: 8px;
+                    margin-top: .5rem;
+                }
+
+                .cal__dow {
+                    font-size: .85rem;
+                    font-weight: 700;
+                    color: #6b7280;
+                    text-align: center;
+                    padding: .25rem 0;
+                }
+
+                .cal__day {
+                    height: 38px;
+                    border-radius: .9rem;
+                    display: grid;
+                    place-items: center;
+                    cursor: pointer;
+                    background: rgba(255,255,255,.85);
+                    border: 1px solid rgba(0,0,0,.06);
+                    transition: transform .15s ease, background-color .15s ease, box-shadow .15s ease;
+                    user-select: none;
+                }
+
+                    .cal__day:hover {
+                        transform: scale(1.02);
+                        background: #fff1df;
+                        box-shadow: 0 10px 18px rgba(0,0,0,.06);
+                    }
+
+                    .cal__day.is-muted {
+                        opacity: .35;
+                        cursor: default;
+                    }
+
+                    .cal__day.is-selected {
+                        background: #111827;
+                        color: #fff;
+                        border-color: #111827;
+                    }
+
+                .cal__picked {
+                    margin-top: .75rem;
+                    font-size: .95rem;
+                    color: #374151;
+                }
+
+                /* ====== Contact list icons ====== */
+                .icon-list {
+                    display: flex;
+                    flex-direction: column;
+                    gap: .65rem;
+                    margin-top: .5rem;
+                }
+
+                .icon-item {
+                    display: flex;
+                    align-items: flex-start;
+                    gap: .6rem;
+                    color: #374151;
+                    line-height: 1.6;
+                }
+
+                .icon {
+                    width: 22px;
+                    height: 22px;
+                    flex: 0 0 22px;
+                    opacity: .85;
+                }
+
+                .map-wrap {
+                    margin-top: 1rem;
+                    overflow: hidden;
+                    border-radius: 1.25rem;
+                    box-shadow: 0 10px 25px rgba(0,0,0,.06);
+                }
+
+                .map-iframe {
+                    width: 100%;
+                    height: 280px;
+                    border: 0;
+                    display: block;
+                }
+    </style>
+</head>
+
+<body id="top">
+
+    <header class="site-header" id="top">
+        <div class="header__inner">
+            <nav class="navbar p-0">
+
+                <!-- LOGO -->
+                <a class="navbar-brand m-0" href="#top">
+                    <img src="grafiki/logo_transparent_bez-napisu.webp"
+                         alt="iClean"
+                         class="header__logo">
+                </a>
+
+                <!-- DESKTOP MENU -->
+                <div class="header__center d-none d-lg-flex">
+                    <a class="header__link" href="#oferta">Oferta</a>
+                    <a class="header__link" href="#cennik">Cennik</a>
+                    <a class="header__link" href="#o-nas">O Nas</a>
+                    <a class="header__link" href="#galeria">Galeria</a>
+                    <a class="header__link" href="#kontakt">Kontakt</a>
+                </div>
+
+                <!-- DESKTOP BUTTON -->
+                <div class="d-none d-lg-flex">
+                    <a href="#" class="header__btn" data-bs-toggle="modal" data-bs-target="#wycenaModal">Wycena 24h</a>
+                </div>
+
+                <!-- MOBILE TOGGLER -->
+                <button class="navbar-toggler d-lg-none ms-auto"
+                        type="button"
+                        data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- OFFCANVAS MOBILE -->
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNav">
+                    <div class="offcanvas-header">
+                        <h5 class="fw-bold m-0">Menu</h5>
+                        <button type="button" class="btn-close"
+                                data-bs-dismiss="offcanvas"></button>
+                    </div>
+
+                    <div class="offcanvas-body">
+                        <a class="nav-link" href="#oferta">Oferta</a>
+                        <a class="nav-link" href="#cennik">Cennik</a>
+                        <a class="nav-link" href="#o-nas">O Nas</a>
+                        <a class="nav-link" href="#galeria">Galeria</a>
+                        <a class="nav-link" href="#kontakt">Kontakt</a>
+
+                        <div class="mt-4">
+                            <a href="#" class="header__btn w-100 text-center" data-bs-toggle="modal" data-bs-target="#wycenaModal">Wycena 24h</a>
+                        </div>
+                    </div>
+                </div>
+
+            </nav>
+        </div>
+    </header>
+
+    <!--Divider-->
+
+    <div class="flex items-center pt-4">
+        <div class="h-px flex-1 bg-linear-to-r from-transparent to-gray-300"></div>
+
+        <h1 class="lead_h1 shrink-0 px-4">Kompleksowe usługi sprzątania</h1>
+
+        <div class="h-px flex-1 bg-linear-to-l from-transparent to-gray-300"></div>
+    </div>
+
+    <!-- OFERTA -->
+    <section id="oferta" class="section-full">
+        <div class="container-center">
+            <!-- zmieniłem na GRID (pewniejsze) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <!-- CYKLICZNE -->
+                <div class="reveal bg-neutral-100 hover:bg-blue-100 transition duration-300 rounded-[12px] p-4 flex flex-col items-center text-left"
+                     data-anim="left" style="animation-delay:0ms">
+
+                    <img src="grafiki/cykliczne_1.webp"
+                         alt="Usługi cykliczne"
+                         class="h-[clamp(200px,24vh,320px)] w-auto object-contain transition-transform duration-[600ms] hover:scale-[1.15]" />
+
+                    <div class="lead_h2 mt-2">
+                        Cykliczne
+                    </div>
+
+                    <p class="text-gray-600 leading-relaxed mt-2">
+                        Regularne usługi sprzątania realizowane w ustalonych odstępach czasu – tygodniowo lub dwutygodniowo. Stała opieka nad porządkiem, świeżość i komfort każdego dnia.
+                    </p>
+                </div>
+
+                <!-- JEDNORAZOWE -->
+                <div class="reveal bg-neutral-100 hover:bg-blue-100 transition duration-300 rounded-[12px] p-4 flex flex-col items-center text-left"
+                     data-anim="right" style="animation-delay:120ms">
+
+                    <img src="grafiki/sprzątanie_w_trakcie.webp"
+                         alt="Usługi jednorazowe"
+                         class="h-[clamp(200px,24vh,320px)] w-auto object-contain transition-transform duration-[600ms] hover:scale-[1.15]" />
+                    <div class="lead_h2 mt-2">
+                        Jednorazowe
+                    </div>
+
+                    <p class="text-gray-600 leading-relaxed mt-2">
+                        Profesjonalne sprzątanie jednorazowe mieszkań i domów, idealne przed ważnym wydarzeniem, po remoncie lub wtedy, gdy potrzebujesz szybkiego efektu czystości bez zobowiązań.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!--Divider-->
+
+    <div class="flex items-center pt-4">
+        <div class="h-px flex-1 bg-linear-to-r from-transparent to-gray-300"></div>
+
+        <h2 class="lead_h1 shrink-0 px-4">Cennik usług sprzątania</h2>
+
+        <div class="h-px flex-1 bg-linear-to-l from-transparent to-gray-300"></div>
+    </div>
+
+    <!--Cennik-->
+    <section id="cennik" class="section-full py-16">
+        <div class="container-center">
+
+            <div class="space-y-8 lg:grid lg:grid-cols-3 sm:gap-6 xl:gap-10 lg:space-y-0">
+
+                <div class="pricing-card reveal" data-anim="left" style="animation-delay:0ms">
+                    <h3 class="pricing-title">
+                        1x w tygodniu
+                    </h3>
+
+                    <div class="pricing-content">
+                        <div class="pricing-price-box">
+                            <span class="pricing-value">od 350zł</span>
+                            <span class="pricing-period">jednorazowo</span>
+                        </div>
+
+                        <div class="mt-4 flex flex-col">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="benefit-text">
+                                    kompleksowe sprzątanie łazienki i WC
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="benefit-text">
+                                    kompleksowe sprzątanie kuchni*
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="benefit-text">
+                                    wycieranie kurzy z powierzchni dostępnych*
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="benefit-text">
+                                    odkurzanie i mycie podłogi
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 .587l3.668 7.431 8.2 1.192-5.934 5.787 1.4 8.168L12 18.896l-7.334 3.869 1.4-8.168-5.934-5.787 8.2-1.192z" />
+                                </svg>
+                                <span class="benefit-text">
+                                    nie obejmuje sprzętów AGD oraz wnętrz szafek
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                        </div>
+
+                        <div class="px-5 pb-5 mt-auto">
+                            <button type="button"
+                                    class="btn-gradient w-full !from-purple-600 !to-blue-400"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#wycenaModal">
+                                zamów teraz
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pricing-card reveal scale-105 z-10 shadow-2xl border-purple-400 !bg-opacity-80 transition-transform duration-[600ms] hover:scale-[1.10]"
+                     data-anim="right"
+                     style="animation-delay:120ms">
+                    <h3 class="pricing-title !bg-purple-400 !text-white">
+                        2x w tygodniu
+                    </h3>
+
+                    <div class="pricing-content">
+                        <div class="pricing-price-box">
+                            <span class="pricing-value">od 250zł</span>
+                            <span class="pricing-period">jednorazowo</span>
+                        </div>
+
+                        <div class="mt-4 flex flex-col">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon !text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="benefit-text font-semibold">
+                                    kompleksowe sprzątanie łazienki i WC
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon !text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="benefit-text font-semibold">
+                                    kompleksowe sprzątanie kuchni*
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon !text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="benefit-text font-semibold">
+                                    wycieranie kurzy z powierzchni dostępnych*
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon !text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="benefit-text font-semibold">
+                                    czyszczenie gniazdek i włączników
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon !text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="benefit-text font-semibold">
+                                    czyszczenie frontów szafek
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 .587l3.668 7.431 8.2 1.192-5.934 5.787 1.4 8.168L12 18.896l-7.334 3.869 1.4-8.168-5.934-5.787 8.2-1.192z" />
+                                </svg>
+                                <span class="benefit-text">
+                                    nie obejmuje sprzętów AGD oraz wnętrz szafek
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon !text-purple-600" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 .587l3.668 7.431 8.2 1.192-5.934 5.787 1.4 8.168L12 18.896l-7.334 3.869 1.4-8.168-5.934-5.787 8.2-1.192z" />
+                                </svg>
+                                <span class="benefit-text italic text-purple-700">
+                                    opcja najczęściej wybierana przez klientów
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                        </div>
+
+                        <div class="px-5 pb-5 mt-auto">
+                            <button type="button"
+                                    class="btn-gradient w-full !from-purple-600 !to-blue-400"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#wycenaModal">
+                                zamów już teraz!
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pricing-card reveal" data-anim="left" style="animation-delay:0ms">
+                    <h3 class="pricing-title">
+                        jednorazowe
+                    </h3>
+
+                    <div class="pricing-content">
+                        <div class="pricing-price-box">
+                            <span class="pricing-value">od 450zł</span>
+                            <span class="pricing-period">jednorazowo</span>
+                        </div>
+
+                        <div class="mt-4 flex flex-col">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="benefit-text">
+                                    kompleksowe sprzątanie łazienki i WC
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="benefit-text">
+                                    kompleksowe sprzątanie kuchni*
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="benefit-text">
+                                    wycieranie kurzy, gniazdek i włączników
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="benefit-text">
+                                    czyszczenie frontów szafek
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="benefit-text">
+                                    do 6-ciu okien w cenie
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+                            <div class="benefit-item">
+                                <svg class="benefit-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="benefit-text">
+                                    odkurzanie i mycie podłogi
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                            <div class="benefit-item">
+                                <svg class="benefit-icon" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 .587l3.668 7.431 8.2 1.192-5.934 5.787 1.4 8.168L12 18.896l-7.334 3.869 1.4-8.168-5.934-5.787 8.2-1.192z" />
+                                </svg>
+                                <span class="benefit-text">
+                                    lodówka, piekarnik w cenie
+                                </span>
+                            </div>
+
+                            <hr class="benefit-divider">
+
+                        </div>
+
+                        <div class="px-5 pb-5 mt-auto">
+                            <button type="button"
+                                    class="btn-gradient w-full !from-purple-600 !to-blue-400"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#wycenaModal">
+                                zamów teraz
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!--Divider-->
+
+    <div class="flex items-center pt-4">
+        <div class="h-px flex-1 bg-linear-to-r from-transparent to-gray-300"></div>
+
+        <h2 class="lead_h1 shrink-0 px-4">iClean - bądź z Nami na bieżąco!</h2>
+
+        <div class="h-px flex-1 bg-linear-to-l from-transparent to-gray-300"></div>
+    </div>
+
+    <section id="newsletter-terminarz" class="sec">
+        <div class="sec__wrap">
+            <div class="sec__grid">
+
+                <!-- Newsletter -->
+                <div class="sec__col" data-anim="left">
+                    <h2 class="lead_h2 mt-2" style="text-align: center;">Newsletter - firma sprzątająca</h2>
+
+                    <div class="ui-card">
+                        <form id="newsletterForm" novalidate class="space-y-4">
+                            <div class="ui-field">
+                                <label class="ui-label" for="newsEmail">Podaj swój adres email.</label>
+                                <input class="ui-input" id="newsEmail" name="email" type="email" placeholder="np. imie@mail.com" required>
+                                <div class="ui-error" id="newsEmailErr">Wpisz poprawny adres e-mail.</div>
+                            </div>
+
+                            <label class="icon-item" style="align-items:center;">
+                                <input id="newsConsent" type="checkbox" style="transform:scale(1.1); margin-top:2px;">
+                                <span>Akceptuję politykę cookies i zgody marketingowe.</span>
+                            </label>
+                            <div class="ui-error" id="newsConsentErr">Zaznacz zgodę, aby zapisać się do newslettera.</div>
+
+                            <button class="ui-btn" type="submit">Zapisz mnie</button>
+                            <p class="ui-help">Bez spamu. 1–2 wiadomości w miesiącu. Wypisanie jednym kliknięciem.</p>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Terminarz -->
+                <div class="sec__col" data-anim="right">
+                    <h2 class="lead_h2 mt-2" style="text-align: center;">Umów usługi sprzątania online</h2>
+                    <p class="ui-help" style="justify-self:center">Wybierz dogodny dla Ciebie termin i umów wizytę online - zadzwonimy z potwierdzeniem!</p>
+                    <div class="cal">
+                        <div class="cal__head">
+                            <div class="cal__title" id="calTitle">Kalendarz</div>
+                            <div class="ui-help">Wybierz dzień i godzinę</div>
+                        </div>
+
+                        <div class="cal__grid" id="calDow">
+                            <div class="cal__dow">Pn</div><div class="cal__dow">Wt</div><div class="cal__dow">Śr</div>
+                            <div class="cal__dow">Cz</div><div class="cal__dow">Pt</div><div class="cal__dow">So</div><div class="cal__dow">Nd</div>
+                        </div>
+
+                        <div class="cal__grid" id="calGrid"></div>
+
+                        <div class="cal__picked" id="calPicked">Wybrana data: <strong>—</strong></div>
+
+                        <form id="bookingForm" novalidate class="space-y-4" style="margin-top: 1rem;">
+                            <div class="ui-field">
+                                <label class="ui-label" for="bookTime">Godzina</label>
+                                <select class="ui-select" id="bookTime" required></select>
+                                <div class="ui-error" id="bookTimeErr">Wybierz godzinę.</div>
+                            </div>
+
+                            <div class="ui-row">
+                                <div class="ui-field">
+                                    <label class="ui-label" for="bookName">Imię</label>
+                                    <input class="ui-input" id="bookName" type="text" placeholder="np. Anna" required>
+                                    <div class="ui-error" id="bookNameErr">Wpisz imię.</div>
+                                </div>
+
+                                <div class="ui-field">
+                                    <label class="ui-label" for="bookPhone">Numer telefonu</label>
+                                    <input class="ui-input" id="bookPhone" type="tel" placeholder="np. 733939696" required>
+                                    <div class="ui-error" id="bookPhoneErr">Wpisz poprawny numer telefonu.</div>
+                                </div>
+                            </div>
+
+                            <input type="hidden" id="bookDateISO" value="">
+                            <div class="ui-error" id="bookDateErr">Wybierz dzień w kalendarzu.</div>
+
+                            <button class="ui-btn" type="submit">Zamów</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--Divider-->
+
+    <div class="flex items-center pt-4">
+        <div class="h-px flex-1 bg-linear-to-r from-transparent to-gray-300"></div>
+
+        <h2 class="lead_h1 shrink-0 px-4">Usługi sprzątania - SEZONOWE!</h2>
+
+        <div class="h-px flex-1 bg-linear-to-l from-transparent to-gray-300"></div>
+    </div>
+
+
+    <!--Usługi dodatkowe-->
+    <section id="dodatkowe" class="section-full ">
+        <div class="two-col-section-card">
+
+            <div class="two-col-left">
+                <div class="two-col-image-window">
+                    <img src="grafiki/pranie_tapicerki.webp"
+                         alt="Pranie tapicerki meblowej"
+                         class="two-col-image">
+                </div>
+            </div>
+
+            <div class="two-col-text-content two-col-right">
+                <h3 class="two-col-heading">Pranie tapicerki meblowej​</h3>
+                <p class="two-col-paragraph">
+                    Dokładne pranie sof, narożników, foteli i krzeseł tapicerowanych. Bezpieczne metody czyszczenia, które odświeżają tkaniny i przedłużają ich żywotność.
+                </p>
+            </div>
+        </div>
+
+        <div class="two-col-section-card">
+
+            <div class="two-col-text-content two-col-right">
+                <h3 class="two-col-heading">
+                    Mycie ciśnieniowe i profesjonalne mycie okien Karcher
+                </h3>
+                <p class="two-col-paragraph">
+                    Profesjonalne mycie ciśnieniowe tarasów, podjazdów i kostki brukowej. Skuteczne usuwanie zabrudzeń, osadów i nalotów, przywracające estetyczny wygląd powierzchni.
+                </p>
+            </div>
+            <div class="two-col-left">
+                <div class="two-col-image-window">
+                    <img src="grafiki/czyszczenie_tarasu.webp"
+                         alt="Mycie ciśnieniowe powierzchni zewnętrznych"
+                         class="two-col-image">
+                </div>
+            </div>
+        </div>
+
+        <div class="two-col-section-card">
+
+            <div class="two-col-left">
+                <div class="two-col-image-window">
+                    <img src="grafiki/tapicerka_przed_po.webp"
+                         alt="Pranie tapicerki samochodowej"
+                         class="two-col-image">
+                </div>
+            </div>
+
+            <div class="two-col-text-content two-col-right">
+                <h3 class="two-col-heading">
+                    Pranie tapicerki samochodowej
+                </h3>
+                <p class="two-col-paragraph">
+                    Skuteczne pranie tapicerki samochodowej z usuwaniem zabrudzeń, plam i nieprzyjemnych zapachów. Wnętrze auta odzyskuje świeżość i estetyczny wygląd.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <!--Divider-->
+
+    <div class="flex items-center pt-4">
+        <div class="h-px flex-1 bg-linear-to-r from-transparent to-gray-300"></div>
+
+        <h2 class="lead_h1 shrink-0 px-4">Galeria</h2>
+
+        <div class="h-px flex-1 bg-linear-to-l from-transparent to-gray-300"></div>
+    </div>
+
+    <!--Galeria-->
+    <section id="galeria" class="section-full py-16">
+        <div class="container-center">
+
+            <p class="sub_lead">
+                Zapraszamy do obejrzenia zdjęć efektów przed, w trakcie i po naszej pracy.
+            </p>
+        </div>
+
+        <div class="simple-carousel" data-visible="3">
+            <button class="c-arrow c-prev" type="button" aria-label="Poprzednie zdjęcie">>&#10094;</button>
+
+            <div class="c-viewport">
+                <div class="c-track">
+                    <div class="c-item"><img src="galeria/1.webp" alt="Sprzątanie kuchni iClean - efekty"></div>
+                    <div class="c-item"><img src="galeria/2.webp" alt="Mycie okien karcherem w Aleksandrowie Łódzkim"></div>
+                    <div class="c-item"><img src="galeria/3.webp" alt="Odkurzanie Dysonem - sprzątanie dywanów"></div>
+                    <div class="c-item"><img src="galeria/4.webp" alt="Pranie tapicerki meblowej i sof - firma sprzątająca iClean"></div>
+                    <div class="c-item"><img src="galeria/5.webp" alt="Profesjonalne środki czystości używane podczas sprzątania łazienki"></div>
+                    <div class="c-item"><img src="galeria/6.webp" alt="Efekt mycia okien karcher - krystalicznie czyste szyby"></div>
+                    <div class="c-item"><img src="galeria/7.webp" alt="Sprzątanie po remoncie Aleksandrów Łódzki - usuwanie pyłu i zabrudzeń"></div>
+                    <div class="c-item"><img src="galeria/8.webp" alt="Czyszczenie kuchni i AGD - profesjonalne usługi sprzątania mieszkań"></div>
+                    <div class="c-item"><img src="galeria/9.webp" alt="Pranie tapicerki samochodowej i odświeżanie wnętrza auta"></div>
+                    <div class="c-item"><img src="galeria/10.webp" alt="Mycie ciśnieniowe kostki brukowej i tarasu - iClean SEZONOWE"></div>
+                    <div class="c-item"><img src="galeria/11.webp" alt="Ekologiczne sprzątanie domu przy użyciu środków Eko-Premium"></div>
+                </div>
+            </div>
+            <button class="c-arrow c-next" type="button" aria-label="Następne zdjęcie">&#10095;</button>
+            <!-- POPUP -->
+            <div class="image-popup" aria-hidden="true">
+                <button class="close-popup" type="button" aria-label="Zamknij">&times;</button>
+                <img class="popup-img" alt="Podgląd zdjęcia">
+            </div>
+        </div>
+    </section>
+    <!--Divider-->
+
+    <div class="flex items-center pt-4">
+        <div class="h-px flex-1 bg-linear-to-r from-transparent to-gray-300"></div>
+
+        <h2 class="lead_h1 shrink-0 px-4">O iClean – firma sprzątająca z doświadczeniem</h2>
+
+        <div class="h-px flex-1 bg-linear-to-l from-transparent to-gray-300"></div>
+    </div>
+
+    <section id="o-nas" class="sec">
+        <div class="sec__wrap">
+            <div class="sec__grid">
+
+                <!-- lewa kolumna -->
+                <div class="sec__col" data-anim="left">
+                    <h2 class="lead_h2 mb-6" style="text-align: center;">O Nas</h2>
+
+                    <div class="img-wrap mb-2">
+                        <img src="grafiki/O_Nas.webp"
+                             alt="Ostatnie spojrzenie na wykonane zlecenie zespolu iClean"
+                             class="img-zoom max-h-[280px] w-full object-cover">
+                    </div>
+
+                    <h3 class="lead_h3" style="justify-self:center">Zaufanie zbierane latami</h3>
+                    <p class="text-gray-600 leading-relaxed mt-2">Nasza historia zaczęła się od prostej idei – chęci przywrócenia spokoju i ładu do domów naszych klientów. iClean to owoc pasji do estetyki oraz wieloletniego doświadczenia w branży, które pozwoliło nam stworzyć kobiecą firmę opartą na zaufaniu i najwyższych standardach czystości.</p>
+
+                    <button class="acc__btn" type="button"
+                            aria-expanded="false"
+                            aria-controls="about-more-1">
+                        <span class="acc__label">rozwiń -></span>
+                        <span class="acc__icon" aria-hidden="true">+</span>
+                    </button>
+
+                    <div id="about-more-1" class="acc__panel" hidden>
+                        <p class="acc__text">
+                            Jesteśmy firmą, która powstała z pasji do porządku i estetyki. iClean działa na rynku od 3 lat,
+                            a nasze 7-letnie doświadczenie w branży usług sprzątania pozwala nam świadczyć usługi na wysokim,
+                            powtarzalnym poziomie. Jako kobieca firma sprzątająca stawiamy na dokładność, kulturę pracy i zaufanie.
+                            Wiemy, że sprzątanie to nie tylko czyste powierzchnie, ale także komfort, spokój i oszczędność czasu
+                            naszych Klientów. Dlatego każde sprzątanie wykonujemy tak, jakby dotyczyło naszego własnego domu.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- prawa kolumna -->
+                <div class="sec__col" data-anim="right">
+                    <h2 class="lead_h2 mb-6" style="text-align: center;">Środki czystości</h2>
+
+                    <div class="space-y-5">
+
+                        <div class="flip" tabindex="0">
+                            <div class="flip__inner">
+                                <div class="flip__face flip__front flip__front--img">
+                                    <img src="grafiki/chemia_standard.webp" alt="Profesjonalne środki czystości i sprzęt sprzątający iClean" class="flip__img">
+                                    <div class="flip__overlay"></div>
+                                    <div class="flip__title">Standard</div>
+                                    <p class="flip__text">Stosowane przez nas wysokiej klasy środki czystości wiodących producentów. Profesjonalne urządzenia do sprzątania jak odkurzacz DYson czy karcher do mycia okien są u Nas w standardzie.</p>
+                                    <span class="flip__cta">Najedź i dowiedz się więcej →</span>
+                                </div>
+
+                                <div class="flip__face flip__back">
+                                    <div class="flip__title">Co to oznacza w praktyce?</div>
+                                    <p class="flip__text">
+                                        Środki podstawowe to profesjonalne preparaty, które można spotkać również w dobrych sklepach – skuteczne, bezpieczne i sprawdzone w regularnym sprzątaniu.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flip" tabindex="0">
+                            <div class="flip__inner">
+                                <div class="flip__face flip__front flip__front--img">
+                                    <img src="grafiki/chenia_eko.webp" alt="Ekologiczne środki czystości bezpieczne dla środowiska" class="flip__img">
+                                    <div class="flip__overlay"></div>
+                                    <div class="flip__title">Eko-PREMIUM</div>
+                                    <p class="flip__text">Dla świadomych ekologicznie klientów.</p>
+                                    <span class="flip__cta">Najedź i dowiedz się więcej →</span>
+                                </div>
+
+                                <div class="flip__face flip__back">
+                                    <div class="flip__title">Co to oznacza w praktyce?</div>
+                                    <p class="flip__text">
+                                        Ekologiczne środki czystości – biodegradowalne, bezpieczne dla dzieci, zwierząt i alergików. Ekologiczne sprzątanie łączy wysoką skuteczność z troską o zdrowie i naturę.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--Divider-->
+
+    <div class="flex items-center pt-4">
+        <div class="h-px flex-1 bg-linear-to-r from-transparent to-gray-300"></div>
+
+        <h2 class="lead_h1 shrink-0 px-4">Opinie o iClean</h2>
+
+        <div class="h-px flex-1 bg-linear-to-l from-transparent to-gray-300"></div>
+    </div>
+
+    <!--Opinie-->
+
+    <section id="opinie" class="sec">
+        <div class="sec__wrap">
+
+            <div class="ui-card" style="max-width: 860px; margin: 0 auto;">
+                <div class="space-y-5">
+
+                    <div class="review" data-rating="5">
+                        <p class="review__text">„Błyskawicznie, dokładnie i bez gadania. Wróciłam do domu i serio było jak po generalce.”</p>
+                        <div class="review__meta">
+                            <span class="review__name">Katarzyna Nowak</span>
+                            <span class="stars" aria-label="Ocena 5/5"></span>
+                        </div>
+                    </div>
+
+                    <hr style="border-color: rgba(0,0,0,.06);">
+
+                    <div class="review" data-rating="4.5">
+                        <p class="review__text">„Super kontakt i punktualność. Kuchnia i łazienka zrobione perfekcyjnie. Polecam.”</p>
+                        <div class="review__meta">
+                            <span class="review__name">Marek Zieliński</span>
+                            <span class="stars" aria-label="Ocena 4.5/5"></span>
+                        </div>
+                    </div>
+
+                    <hr style="border-color: rgba(0,0,0,.06);">
+
+                    <div class="review" data-rating="5">
+                        <p class="review__text">„Widać doświadczenie. Detale typu listwy, baterie, szkło – wszystko dopieszczone.”</p>
+                        <div class="review__meta">
+                            <span class="review__name">Agnieszka Kowalczyk</span>
+                            <span class="stars" aria-label="Ocena 5/5"></span>
+                        </div>
+                    </div>
+
+                    <hr style="border-color: rgba(0,0,0,.06);">
+
+                    <div class="review" data-rating="4.5">
+                        <p class="review__text">„Bardzo kulturalnie i sprawnie. Dla mnie największy plus: powtarzalna jakość.”</p>
+                        <div class="review__meta">
+                            <span class="review__name">Piotr Wiśniewski</span>
+                            <span class="stars" aria-label="Ocena 4.5/5"></span>
+                        </div>
+                    </div>
+
+                    <hr style="border-color: rgba(0,0,0,.06);">
+
+                    <div class="review" data-rating="5">
+                        <p class="review__text">„Miałam obawy o chemię przy dziecku – wszystko wytłumaczone i bezpiecznie dobrane.”</p>
+                        <div class="review__meta">
+                            <span class="review__name">Joanna Krawczyk</span>
+                            <span class="stars" aria-label="Ocena 5/5"></span>
+                        </div>
+                    </div>
+
+                    <hr style="border-color: rgba(0,0,0,.06);">
+
+                    <div class="review" data-rating="4.5">
+                        <p class="review__text">„Łatwe umawianie, szybka realizacja, efekt bardzo na plus. Na pewno wrócę.”</p>
+                        <div class="review__meta">
+                            <span class="review__name">Tomasz Dąbrowski</span>
+                            <span class="stars" aria-label="Ocena 4.5/5"></span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Divider-->
+
+    <div class="flex items-center pt-4">
+        <div class="h-px flex-1 bg-linear-to-r from-transparent to-gray-300"></div>
+
+        <h2 class="lead_h1 shrink-0 px-4">Skontaktuj się z Nami</h2>
+
+        <div class="h-px flex-1 bg-linear-to-l from-transparent to-gray-300"></div>
+    </div>
+
+    <section id="kontakt" class="sec">
+        <div class="sec__wrap">
+            <div class="sec__grid">
+
+                <!-- Adres + mapa -->
+                <div class="sec__col" data-anim="left">
+                    <div class="ui-card">
+                        <div class="icon-list">
+                            <span class="ui-label">Dane kontaktowe:</span>
+                            <div class="icon-item">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M6.5 3.5h3l1 4-2 1c1.2 2.4 3.1 4.3 5.5 5.5l1.1-2 4 1v3c0 1-1 2-2.2 2C10.7 19 5 13.3 5 6.7 5 5.5 5.8 3.5 6.5 3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                                <div><strong>Telefon:</strong> 733 939 696</div>
+                            </div>
+
+                            <div class="icon-item">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.7" /><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                                <div><strong>E-mail:</strong> iCleanlodz@gmail.com</div>
+                            </div>
+
+                            <div class="icon-item">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M12 20s7-4.4 7-10a7 7 0 1 0-14 0c0 5.6 7 10 7 10Z" stroke="currentColor" stroke-width="1.7" /><path d="M12 10.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" stroke="currentColor" stroke-width="1.7" /></svg>
+                                <div><strong>Miasto:</strong> Aleksandrów Łódzki</div>
+                            </div>
+
+                            <div class="icon-item">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M10 14a4 4 0 0 1 0-6l1-1a4 4 0 0 1 6 6l-1 1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" /><path d="M14 10a4 4 0 0 1 0 6l-1 1a4 4 0 1 1-6-6l1-1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" /></svg>
+                                <div><strong>Strona:</strong> iCleanlodz.pl</div>
+                            </div>
+                        </div>
+
+                        <div class="map-wrap">
+                            <iframe class="map-iframe"
+                                    loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade"
+                                    src="https://www.google.com/maps?q=Aleksandr%C3%B3w%20%C5%81%C3%B3dzki&output=embed"
+                                    title="Mapa - Aleksandrów Łódzki">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formularz -->
+                <div class="sec__col" data-anim="right">
+                    <div class="ui-card">
+                        <span class="ui-label">
+                            Formularz kontaktowy.
+                        </span>
+                        <form id="contactForm" novalidate class="space-y-4">
+                            <div class="ui-field">
+                                <input class="ui-input" id="cName" type="text" placeholder="Podaj swoje imię." required>
+                                <div class="ui-error" id="cNameErr">Wpisz imię.</div>
+                            </div>
+
+                            <div class="ui-field">
+                                <input class="ui-input" id="cContact" type="text" placeholder="Telefon lub e-mail" required>
+                                <div class="ui-error" id="cContactErr">Wpisz poprawny numer telefonu lub e-mail.</div>
+                                <div class="ui-help">*akceptujemy jedno pole: numer telefonu albo adres e-mail.</div>
+                            </div>
+
+                            <div class="ui-field">
+                                <textarea class="ui-textarea" id="cMsg" placeholder="Tu jest miejsce na Twoją wiadomość." required></textarea>
+                                <div class="ui-error" id="cMsgErr">Wpisz treść wiadomości.</div>
+                            </div>
+
+                            <button class="ui-btn" type="submit">Wyślij</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--Footer-->
+
+    <footer class="py-5" style="background:#111827; color:white;">
+        <div class="container" style="max-width:80%;">
+            <div class="row text-center text-md-start align-items-center">
+
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h5 class="fw-bold">iClean</h5>
+                    <p class="mb-0 small">Profesjonalne usługi sprzątania</p>
+                </div>
+
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <ul class="list-unstyled small">
+                        <li><a href="#oferta" class="text-white text-decoration-none">Oferta</a></li>
+                        <li><a href="#cennik" class="text-white text-decoration-none">Cennik</a></li>
+                        <li><a href="#o-nas" class="text-white text-decoration-none">O Nas</a></li>
+                        <li><a href="#kontakt" class="text-white text-decoration-none">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <p class="small mb-1">Aleksandrów Łódzki</p>
+                    <p class="small mb-1">733 939 696</p>
+                    <p class="small mb-0">© 2026 iClean</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!--Button UP - gora strony-->
+    <button id="backToTop"
+            class="fixed bottom-[5%] right-[5%] z-[9999] flex items-center gap-3 px-5 py-3 shadow-lg backdrop-blur-sm transition-all duration-500 ease-in-out hover:scale-105 hover:shadow-xl opacity-0 translate-x-10 pointer-events-none"
+            style="
+        background-color: #908DCE94;
+        border-radius: 15px;
+        font-family: 'Roboto Condensed', sans-serif;
+    ">
+
+        <div class="flex items-center justify-center transition-transform duration-300 hover:-translate-y-1"
+             style="
+            width: 30px;
+            height: 30px;
+            color: #FA76F0;
+            border: 1px solid #D99BD8;
+            border-radius: 50%;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+         ">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3" stroke="currentColor" class="w-5 h-5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+            </svg>
+        </div>
+
+        <span style="
+        font-size: 22px;
+        font-weight: 400;
+        color: #908DCE;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    ">
+            Do góry
+        </span>
+    </button>
+
+    <script>
+        /* ====== Helpers ====== */
+        const isEmail = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/i.test(v.trim());
+        const cleanPhone = (v) => v.replace(/[^\d+]/g, "");
+        const isPhonePL = (v) => {
+            const p = cleanPhone(v);
+            // 9 cyfr PL lub +48 + 9 cyfr
+            return /^(\+48)?\d{9}$/.test(p);
+        };
+        const showErr = (el, on) => el && el.classList.toggle("is-on", !!on);
+
+        /* ====== Reviews stars from data-rating ====== */
+        (function () {
+            const starFull = `<span class="star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.3 18.2 21l-1.6-7 5.4-4.7-7.1-.6L12 2 9.1 8.7 2 9.3 7.4 14l-1.6 7L12 17.3z"/></svg></span>`;
+            const starEmpty = `<span class="star" aria-hidden="true" style="opacity:.25"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.3 18.2 21l-1.6-7 5.4-4.7-7.1-.6L12 2 9.1 8.7 2 9.3 7.4 14l-1.6 7L12 17.3z"/></svg></span>`;
+            const starHalf = `<span class="star" aria-hidden="true" style="position:relative;">
+                                                <svg viewBox="0 0 24 24" fill="currentColor" style="opacity:.25"><path d="M12 17.3 18.2 21l-1.6-7 5.4-4.7-7.1-.6L12 2 9.1 8.7 2 9.3 7.4 14l-1.6 7L12 17.3z"/></svg>
+                                                <svg viewBox="0 0 24 24" fill="currentColor" style="position:absolute; inset:0; clip-path: inset(0 50% 0 0);"><path d="M12 17.3 18.2 21l-1.6-7 5.4-4.7-7.1-.6L12 2 9.1 8.7 2 9.3 7.4 14l-1.6 7L12 17.3z"/></svg>
+                                              </span>`;
+
+            document.querySelectorAll(".review").forEach(r => {
+                const rating = parseFloat(r.dataset.rating || "0");
+                const starsEl = r.querySelector(".stars");
+                if (!starsEl) return;
+
+                const full = Math.floor(rating);
+                const half = (rating - full) >= 0.5 ? 1 : 0;
+                const empty = 5 - full - half;
+
+                starsEl.innerHTML = starFull.repeat(full) + (half ? starHalf : "") + starEmpty.repeat(empty);
+            });
+        })();
+
+        /* ====== Newsletter validation ====== */
+        (function () {
+            const f = document.getElementById("newsletterForm");
+            if (!f) return;
+
+            const email = document.getElementById("newsEmail");
+            const consent = document.getElementById("newsConsent");
+            const eErr = document.getElementById("newsEmailErr");
+            const cErr = document.getElementById("newsConsentErr");
+
+            f.addEventListener("submit", (ev) => {
+                ev.preventDefault();
+
+                const okEmail = isEmail(email.value);
+                const okConsent = !!consent.checked;
+
+                showErr(eErr, !okEmail);
+                showErr(cErr, !okConsent);
+
+                if (okEmail && okConsent) {
+                    alert("Zapisano do newslettera ✅ (demo)");
+                    f.reset();
+                    showErr(eErr, false);
+                    showErr(cErr, false);
+                }
+            });
+        })();
+
+        /* ====== Calendar (current month) + booking ====== */
+        (function () {
+            const grid = document.getElementById("calGrid");
+            const title = document.getElementById("calTitle");
+            const picked = document.getElementById("calPicked");
+            const timeSel = document.getElementById("bookTime");
+            const dateISO = document.getElementById("bookDateISO");
+
+            if (!grid || !title || !picked || !timeSel || !dateISO) return;
+
+            // Fill times (08:00 - 18:00 co 60 min)
+            const times = [];
+            for (let h = 8; h <= 18; h++) {
+                const t = String(h).padStart(2, "0") + ":00";
+                times.push(t);
+            }
+            timeSel.innerHTML = `<option value="">— wybierz —</option>` + times.map(t => `<option value="${t}">${t}</option>`).join("");
+
+            const now = new Date();
+            const y = now.getFullYear();
+            const m = now.getMonth(); // current month
+
+            const monthName = now.toLocaleString("pl-PL", { month: "long" });
+            title.textContent = `Najbliższy miesiąc: ${monthName} ${y}`;
+
+            // Monday-first: JS getDay() => 0=Sun..6=Sat
+            const first = new Date(y, m, 1);
+            const daysInMonth = new Date(y, m + 1, 0).getDate();
+            const firstDow = (first.getDay() + 6) % 7; // 0=Mon..6=Sun
+
+            // Render
+            grid.innerHTML = "";
+            const totalCells = Math.ceil((firstDow + daysInMonth) / 7) * 7;
+
+            let selectedCell = null;
+
+            for (let i = 0; i < totalCells; i++) {
+                const cell = document.createElement("div");
+                cell.className = "cal__day";
+
+                const dayNum = i - firstDow + 1;
+                const inMonth = dayNum >= 1 && dayNum <= daysInMonth;
+
+                if (!inMonth) {
+                    cell.classList.add("is-muted");
+                    cell.textContent = "·";
+                } else {
+                    cell.textContent = String(dayNum);
+
+                    const d = new Date(y, m, dayNum);
+                    const iso = d.toISOString().slice(0, 10); // YYYY-MM-DD
+
+                    cell.addEventListener("click", () => {
+                        if (selectedCell) selectedCell.classList.remove("is-selected");
+                        cell.classList.add("is-selected");
+                        selectedCell = cell;
+
+                        dateISO.value = iso;
+                        picked.innerHTML = `Wybrana data: <strong>${d.toLocaleDateString("pl-PL")}</strong>`;
+                    });
+                }
+
+                grid.appendChild(cell);
+            }
+
+            // Booking submit
+            const form = document.getElementById("bookingForm");
+            const n = document.getElementById("bookName");
+            const p = document.getElementById("bookPhone");
+            const eDate = document.getElementById("bookDateErr");
+            const eTime = document.getElementById("bookTimeErr");
+            const eName = document.getElementById("bookNameErr");
+            const ePhone = document.getElementById("bookPhoneErr");
+
+            form.addEventListener("submit", (ev) => {
+                ev.preventDefault();
+
+                const okDate = !!dateISO.value;
+                const okTime = !!timeSel.value;
+                const okName = n.value.trim().length >= 2;
+                const okPhone = isPhonePL(p.value);
+
+                showErr(eDate, !okDate);
+                showErr(eTime, !okTime);
+                showErr(eName, !okName);
+                showErr(ePhone, !okPhone);
+
+                if (okDate && okTime && okName && okPhone) {
+                    alert(`Zamówienie przyjęte ✅ (demo)\n\nData: ${dateISO.value}\nGodzina: ${timeSel.value}\nImię: ${n.value.trim()}\nTel: ${cleanPhone(p.value)}`);
+                    form.reset();
+                    dateISO.value = "";
+                    picked.innerHTML = `Wybrana data: <strong>—</strong>`;
+                    if (selectedCell) selectedCell.classList.remove("is-selected");
+                    selectedCell = null;
+                    [eDate, eTime, eName, ePhone].forEach(x => showErr(x, false));
+                }
+            });
+        })();
+
+        /* ====== Contact form validation ====== */
+        (function () {
+            const f = document.getElementById("contactForm");
+            if (!f) return;
+
+            const name = document.getElementById("cName");
+            const contact = document.getElementById("cContact");
+            const msg = document.getElementById("cMsg");
+
+            const eName = document.getElementById("cNameErr");
+            const eContact = document.getElementById("cContactErr");
+            const eMsg = document.getElementById("cMsgErr");
+
+            f.addEventListener("submit", (ev) => {
+                ev.preventDefault();
+
+                const okName = name.value.trim().length >= 2;
+                const v = contact.value.trim();
+                const okContact = v.includes("@") ? isEmail(v) : isPhonePL(v);
+                const okMsg = msg.value.trim().length >= 10;
+
+                showErr(eName, !okName);
+                showErr(eContact, !okContact);
+                showErr(eMsg, !okMsg);
+
+                if (okName && okContact && okMsg) {
+                    alert("Wiadomość wysłana ✅ (demo)");
+                    f.reset();
+                    [eName, eContact, eMsg].forEach(x => showErr(x, false));
+                }
+            });
+        })();
+    </script>
+    <script>
+        (() => {
+            const carousel = document.querySelector('.simple-carousel');
+            if (!carousel) return;
+
+            const track = carousel.querySelector('.c-track');
+            const items = Array.from(carousel.querySelectorAll('.c-item'));
+            const btnPrev = carousel.querySelector('.c-prev');
+            const btnNext = carousel.querySelector('.c-next');
+            const popup = carousel.querySelector('.image-popup');
+            const popupImg = carousel.querySelector('.popup-img');
+            const popupClose = carousel.querySelector('.close-popup');
+
+            let index = 0;
+
+            const visibleCount = () => {
+                const w = window.innerWidth;
+                if (w < 640) return 1;
+                if (w < 1024) return 2;
+                return 3;
+            };
+
+            const maxIndex = () => Math.max(0, items.length - visibleCount());
+
+            const update = () => {
+                const itemW = items[0]?.getBoundingClientRect().width || 0;
+                track.style.transform = `translateX(${-index * itemW}px)`;
+            };
+
+            const clampIndex = () => { index = Math.max(0, Math.min(index, maxIndex())); };
+
+            btnPrev?.addEventListener('click', () => { index--; clampIndex(); update(); });
+            btnNext?.addEventListener('click', () => { index++; clampIndex(); update(); });
+
+            // Popup
+            track?.addEventListener('click', (e) => {
+                const img = e.target.closest('img');
+                if (!img || !popup || !popupImg) return;
+                popupImg.src = img.getAttribute('src') || '';
+                popup.style.display = 'flex';
+                popup.setAttribute('aria-hidden', 'false');
+            });
+
+            const closePopup = () => {
+                if (!popup) return;
+                popup.style.display = 'none';
+                popup.setAttribute('aria-hidden', 'true');
+                if (popupImg) popupImg.removeAttribute('src');
+            };
+
+            popupClose?.addEventListener('click', closePopup);
+            popup?.addEventListener('click', (e) => { if (e.target === popup) closePopup(); });
+            window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePopup(); });
+
+            // Resize recalculation
+            window.addEventListener('resize', () => { clampIndex(); update(); });
+
+            // Initial
+            clampIndex();
+            update();
+        })();
+    </script>
+    <script>
+        (function () {
+            const items = document.querySelectorAll("[data-anim]");
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach(e => {
+                    if (!e.isIntersecting) return;
+                    const dir = e.target.dataset.anim; // left | right
+                    e.target.classList.add(dir === "left" ? "inview-left" : "inview-right");
+                    io.unobserve(e.target);
+                });
+            }, { threshold: 0.18 });
+
+            items.forEach(el => io.observe(el));
+        })();
+    </script>
+    <script>
+        document.querySelectorAll(".acc__btn").forEach(btn => {
+            const panel = document.getElementById(btn.getAttribute("aria-controls"));
+            const icon = btn.querySelector(".acc__icon");
+            const label = btn.querySelector(".acc__label");
+
+            btn.addEventListener("click", () => {
+                const isOpen = btn.getAttribute("aria-expanded") === "true";
+                btn.setAttribute("aria-expanded", String(!isOpen));
+
+                panel.hidden = isOpen;               // otwórz/zamknij
+                panel.classList.toggle("is-open", !isOpen); // steruje clampem
+
+                if (icon) icon.textContent = isOpen ? "+" : "–";
+                if (label) label.textContent = isOpen ? "Dowiedz się więcej" : "zwiń <-";
+            });
+        });
+    </script>
+    <script>
+        document.querySelectorAll(".flip").forEach(card => {
+            card.addEventListener("click", () => card.classList.toggle("is-flipped"));
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        (() => {
+            const header = document.querySelector(".site-header");
+            const onScroll = () => header && header.classList.toggle("is-scrolled", window.scrollY > 10);
+            onScroll();
+            window.addEventListener("scroll", onScroll, { passive: true });
+
+            const offEl = document.getElementById("offcanvasNav");
+            if (!offEl || !window.bootstrap) return;
+
+            offEl.querySelectorAll('a.nav-link[href^="#"]').forEach(a => {
+                a.addEventListener("click", () => {
+                    const inst = bootstrap.Offcanvas.getInstance(offEl);
+                    if (inst) inst.hide();
+                });
+            });
+        })();
+    </script>
+
+    <!-- wycena_popup.html -->
+    <div class="modal fade" id="wycenaModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content" style="border-radius:16px;">
+                <div class="modal-header">
+                    <h5 class="modal-title" style="font-family:'Yesteryear',cursive;font-size:28px;color:#80C2FF;">
+                        Wycena 24h
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zamknij"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <div class="ic-wycena">
+
+                        <div class="ic-row">
+                            <label>1) Usługa</label>
+                            <select id="typ" class="form-select">
+                                <option value="cykliczne">Cykliczne</option>
+                                <option value="jednorazowe">Jednorazowe</option>
+                            </select>
+                        </div>
+
+                        <div class="ic-row" id="freqRow">
+                            <label>2) Częstotliwość</label>
+                            <select id="freq" class="form-select">
+                                <option value="1">1x w tygodniu</option>
+                                <option value="2">2x w tygodniu</option>
+                            </select>
+                        </div>
+
+                        <hr>
+
+                        <div class="ic-row">
+                            <label>3) Wybór</label>
+
+                            <div class="ic-box">
+                                <strong>Kuchnia</strong>
+                                <label><input type="radio" name="kuchnia" value="0" checked> pomiń</label>
+                                <label><input type="radio" name="kuchnia" value="90"> bez AGD</label>
+                                <label><input type="radio" name="kuchnia" value="130"> z AGD</label>
+                            </div>
+
+                            <div class="ic-box">
+                                <strong>Łazienka</strong>
+                                <label><input type="radio" name="lazienka" value="0" checked> pomiń</label>
+                                <label><input type="radio" name="lazienka" value="80"> standard</label>
+                                <label><input type="radio" name="lazienka" value="120"> usunięcie kamienia</label>
+                            </div>
+
+                            <div class="ic-box">
+                                <strong>Meble</strong>
+                                <label><input type="radio" name="meble" value="0" checked> pomiń</label>
+                                <label><input type="radio" name="meble" value="60"> z zewnątrz</label>
+                                <label><input type="radio" name="meble" value="110"> wewnątrz</label>
+                            </div>
+                        </div>
+
+                        <hr>
+
+                        <div class="ic-row">
+                            <label>4) Dodatkowe</label>
+                            <label><input type="checkbox" id="micro" data-price="25"> Mikrofala (+25)</label>
+                            <label><input type="checkbox" id="oven" data-price="45"> Piekarnik (+45)</label>
+                            <label><input type="checkbox" id="windows"> Okna</label>
+
+                            <div class="ic-row ic-sub" id="winCountRow" style="display:none;">
+                                <label>Ile okien (2–6)</label>
+                                <input id="winCount" type="number" min="2" max="6" value="2" class="form-control">
+                            </div>
+                        </div>
+
+                        <div class="ic-row">
+                            <label>5) Środki chemiczne</label>
+                            <select id="chem" class="form-select">
+                                <option value="1">Standard</option>
+                                <option value="1.15">Eko-premium (+15%)</option>
+                            </select>
+                        </div>
+
+                        <div class="ic-price">
+                            <div>6) Wstępna cena:</div>
+                            <div class="ic-price-big"><span id="priceMin">0</span> – <span id="priceMax">0</span> zł</div>
+                            <small>*Cena orientacyjna. Dokładną potwierdzimy po krótkiej rozmowie / zdjęciach.</small>
+                        </div>
+
+                        <button type="button" class="ic-send" id="wycenaSend">Wyślij zapytanie</button>
+
+                        <div id="wycenaThanks" class="alert alert-success" style="display:none; margin-top:12px;">
+                            <strong>Dziękujemy!</strong> Twoja wiadomość została wysłana, skontaktujemy się z Tobą w najbliższym dniu roboczym.<br><br>
+                            Pozdrawiamy,<br>
+                            <strong>— zespół IClean.</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .ic-wycena {
+            font-size: 14px;
+        }
+
+        .ic-row {
+            margin: 10px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .ic-box {
+            border: 1px solid rgba(0,0,0,.1);
+            padding: 10px;
+            border-radius: 10px;
+            margin: 8px 0;
+        }
+
+        .ic-sub {
+            margin-top: 8px;
+        }
+
+        .ic-price {
+            margin-top: 14px;
+            padding: 12px;
+            border-radius: 12px;
+            border: 1px solid rgba(0,0,0,.1);
+        }
+
+        .ic-price-big {
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .ic-send {
+            margin-top: 12px;
+            width: 100%;
+            padding: 12px;
+            border-radius: 12px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+
+    <script>
+        (function () {
+            const base = 160;
+
+            const typ = document.getElementById('typ');
+            const freqRow = document.getElementById('freqRow');
+            const freq = document.getElementById('freq');
+            const chem = document.getElementById('chem');
+
+            const windows = document.getElementById('windows');
+            const winCountRow = document.getElementById('winCountRow');
+            const winCount = document.getElementById('winCount');
+
+            const priceMinEl = document.getElementById('priceMin');
+            const priceMaxEl = document.getElementById('priceMax');
+
+            function valRadio(name) {
+                const el = document.querySelector(`input[name="${name}"]:checked`);
+                return el ? parseFloat(el.value) : 0;
+            }
+
+            function recalc() {
+                const isCyclic = typ.value === 'cykliczne';
+                freqRow.style.display = isCyclic ? 'flex' : 'none';
+                winCountRow.style.display = windows.checked ? 'flex' : 'none';
+
+                const kitchen = valRadio('kuchnia');
+                const bath = valRadio('lazienka');
+                const furn = valRadio('meble');
+
+                const micro = document.getElementById('micro').checked ? 25 : 0;
+                const oven = document.getElementById('oven').checked ? 45 : 0;
+
+                const win = windows.checked
+                    ? (Math.max(2, Math.min(6, parseInt(winCount.value || 2, 10))) * 25)
+                    : 0;
+
+                let sum = base + kitchen + bath + furn + micro + oven + win;
+
+                let freqMul = 1;
+                if (isCyclic) freqMul = (freq.value === '1') ? 0.90 : 0.80;
+
+                const chemMul = parseFloat(chem.value || 1);
+
+                const price = sum * freqMul * chemMul;
+
+                const min = Math.round(price * 0.90);
+                const max = Math.round(price * 1.10);
+
+                priceMinEl.textContent = min;
+                priceMaxEl.textContent = max;
+            }
+
+            document.querySelectorAll('#wycenaModal input, #wycenaModal select').forEach(el => {
+                el.addEventListener('change', recalc);
+                el.addEventListener('input', recalc);
+            });
+
+            recalc();
+
+            document.getElementById('wycenaSend').addEventListener('click', () => {
+                document.getElementById('wycenaThanks').style.display = 'block';
+            });
+        })();</script>
+
+    <script>
+        const backToTopBtn = document.getElementById('backToTop');
+
+        // Funkcja pokazująca przycisk z opóźnieniem 2s
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                backToTopBtn.classList.add('show-btn');
+            }, 2000); // 2 sekundy opóźnienia
+        });
+
+        // Płynny scroll po kliknięciu
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+
+</body>
+
+</html>
